@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_bg">#1AFFFFFF</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="liquid_blue">#E3F2FD</color>
+    <color name="liquid_green">#E8F5E9</color>
+    <color name="deep_ocean">#0D47A1</color>
+    <color name="soft_white">#F8F9FA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="pitch_green">#2E7D32</color>
+    <color name="text_main">#1A1A1B</color>
+    <color name="text_sub">#70757A</color>
+    <color name="bg_main">#F0F2F5</color>
+
+    <!-- Missing colors added -->
+    <color name="primary_dark">#002171</color>
+    <color name="meta_cyan_light">#E0F7FA</color>
+    <color name="header_begin">#1976D2</color>
+    <color name="header_end">#0D47A1</color>
+    <color name="accent_blue">#2196F3</color>
+    <color name="accent_orange">#FF9800</color>
+</resources>
